@@ -1,16 +1,13 @@
 # 🏛️ KRG e-Visit System
 
-> **Government-Grade Digital Immigration Management Platform**  
+> **AUIS capstone project** — a full-stack digital immigration management platform built as my Software Engineering capstone at the American University of Iraq, Sulaimani. It is not a deployed government system.  
 > Complete end-to-end solution for electronic visa applications, officer workflows, supervisor management, and director analytics for the Kurdistan Region of Iraq.
 
-[![GitHub Stars](https://img.shields.io/github/stars/Zak9110/KRG-Residency-System_V2?style=social)](https://github.com/Zak9110/KRG-Residency-System_V2)
-[![GitHub Forks](https://img.shields.io/github/forks/Zak9110/KRG-Residency-System_V2?style=social)](https://github.com/Zak9110/KRG-Residency-System_V2/fork)
-
-[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)](https://github.com/Zak9110/KRG-Residency-System_V2)
-[![Progress](https://img.shields.io/badge/Feature%20Complete-100%25-success)](https://github.com/Zak9110/KRG-Residency-System_V2)
-[![Tests](https://img.shields.io/badge/Tests-Passing-success)](https://github.com/Zak9110/KRG-Residency-System_V2)
+[![Status](https://img.shields.io/badge/Type-AUIS%20Capstone-blue)](https://github.com/Zak9110/KRG_V3CC)
+[![Progress](https://img.shields.io/badge/Feature%20Complete-100%25-success)](https://github.com/Zak9110/KRG_V3CC)
+[![Tests](https://img.shields.io/badge/Tests-Passing-success)](https://github.com/Zak9110/KRG_V3CC)
 [![Stack](https://img.shields.io/badge/Stack-PNPM%20Monorepo-purple)](https://pnpm.io)
-[![License](https://img.shields.io/github/license/Zak9110/KRG-Residency-System_V2)](https://github.com/Zak9110/KRG-Residency-System_V2/blob/main/LICENSE)
+[![License](https://img.shields.io/github/license/Zak9110/KRG_V3CC)](https://github.com/Zak9110/KRG_V3CC/blob/main/LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://typescriptlang.org)
 [![Prisma](https://img.shields.io/badge/Prisma-6-2D3748)](https://prisma.io)
@@ -238,8 +235,8 @@ KRGv3/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-org/krg-evisit.git
-   cd krg-evisit
+   git clone https://github.com/Zak9110/KRG_V3CC.git
+   cd KRG_V3CC
    ```
 
 2. **Install dependencies**
@@ -575,17 +572,15 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Development Team
 
-**Developer**: Zaida Aziz  
-**Institution**: University/College Name  
+**Developer**: Zaid Khudhur ([@Zak9110](https://github.com/Zak9110))  
+**Institution**: American University of Iraq, Sulaimani (AUIS)  
 **Project Type**: Capstone Project  
-**Academic Year**: 2024-2025  
-**Supervisor**: Dr. Name Here
+**Academic Year**: 2024-2025
 
 ---
 
 ## 🙏 Acknowledgments
 
-- **Kurdistan Regional Government** - Project sponsor and requirements provider
 - **Next.js Team** - Excellent React framework
 - **Prisma Team** - Modern ORM with great DX
 - **Vercel & Railway** - Deployment platforms
@@ -596,9 +591,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 For questions or issues:
-- 📧 Email: zaida@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/your-org/krg-evisit/issues)
-- 📖 Documentation: [Full Docs](https://docs.krg-evisit.com)
+- 📧 Email: zaidalhababy@gmail.com
+- 🐛 Issues: [GitHub Issues](https://github.com/Zak9110/KRG_V3CC/issues)
 
 ---
 
